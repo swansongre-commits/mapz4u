@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09",
+  "generated": "2026-12-10",
   "embed": "tfidf-char24",
   "topics": {
     "art": {
@@ -257,12 +257,6 @@
           "score": 0.2305
         },
         {
-          "id": "tour-130712",
-          "name": "농업과학관",
-          "type": "상설시설",
-          "score": 0.2295
-        },
-        {
           "id": "tour-2778182",
           "name": "울산과학관",
           "type": "상설시설",
@@ -273,6 +267,12 @@
           "name": "최무선과학관",
           "type": "상설시설",
           "score": 0.2187
+        },
+        {
+          "id": "tour-2545920",
+          "name": "국립어린이과학관",
+          "type": "상설시설",
+          "score": 0.2162
         }
       ],
       "books": [
@@ -513,7 +513,7 @@
           "score": 0.2117
         },
         {
-          "isbn": "9791162336069",
+          "isbn": "9791162337301",
           "title": "뼈뼈 사우루스",
           "score": 0.1899
         },
@@ -1335,12 +1335,12 @@
       {
         "topic": "space",
         "name": "우주",
-        "score": 0.3905
+        "score": 0.3908
       },
       {
         "topic": "animal",
         "name": "동물",
-        "score": 0.2387
+        "score": 0.2388
       }
     ],
     "animal": [
@@ -1371,7 +1371,7 @@
       {
         "topic": "science",
         "name": "과학실험",
-        "score": 0.3905
+        "score": 0.3908
       },
       {
         "topic": "history",
@@ -1482,20 +1482,20 @@
     "science": {
       "art": 0.1573,
       "history": 0.197,
-      "animal": 0.2387,
-      "body": 0.14,
-      "space": 0.3905,
-      "plant": 0.1439,
-      "sealife": 0.2128,
-      "sports": 0.108,
-      "cooking": 0.0762,
-      "insect": 0.1389,
-      "music": 0.1218
+      "animal": 0.2388,
+      "body": 0.1401,
+      "space": 0.3908,
+      "plant": 0.1434,
+      "sealife": 0.2131,
+      "sports": 0.1079,
+      "cooking": 0.0764,
+      "insect": 0.139,
+      "music": 0.1217
     },
     "animal": {
       "art": 0.1668,
       "history": 0.4069,
-      "science": 0.2387,
+      "science": 0.2388,
       "body": 0.1228,
       "space": 0.1249,
       "plant": 0.2089,
@@ -1508,7 +1508,7 @@
     "body": {
       "art": 0.168,
       "history": 0.3132,
-      "science": 0.14,
+      "science": 0.1401,
       "animal": 0.1228,
       "space": 0.0691,
       "plant": 0.1725,
@@ -1521,7 +1521,7 @@
     "space": {
       "art": 0.1586,
       "history": 0.1675,
-      "science": 0.3905,
+      "science": 0.3908,
       "animal": 0.1249,
       "body": 0.0691,
       "plant": 0.1203,
@@ -1534,7 +1534,7 @@
     "plant": {
       "art": 0.2934,
       "history": 0.323,
-      "science": 0.1439,
+      "science": 0.1434,
       "animal": 0.2089,
       "body": 0.1725,
       "space": 0.1203,
@@ -1547,7 +1547,7 @@
     "sealife": {
       "art": 0.1322,
       "history": 0.2854,
-      "science": 0.2128,
+      "science": 0.2131,
       "animal": 0.4128,
       "body": 0.0891,
       "space": 0.0964,
@@ -1560,7 +1560,7 @@
     "sports": {
       "art": 0.2567,
       "history": 0.3292,
-      "science": 0.108,
+      "science": 0.1079,
       "animal": 0.1324,
       "body": 0.1133,
       "space": 0.1038,
@@ -1573,7 +1573,7 @@
     "cooking": {
       "art": 0.1337,
       "history": 0.3073,
-      "science": 0.0762,
+      "science": 0.0764,
       "animal": 0.1166,
       "body": 0.0995,
       "space": 0.061,
@@ -1586,7 +1586,7 @@
     "insect": {
       "art": 0.1743,
       "history": 0.3705,
-      "science": 0.1389,
+      "science": 0.139,
       "animal": 0.3134,
       "body": 0.1096,
       "space": 0.0944,
@@ -1599,7 +1599,7 @@
     "music": {
       "art": 0.2566,
       "history": 0.3209,
-      "science": 0.1218,
+      "science": 0.1217,
       "animal": 0.128,
       "body": 0.1381,
       "space": 0.0999,

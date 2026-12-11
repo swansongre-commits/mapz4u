@@ -11,11 +11,11 @@
       "history"
     ],
     "age_band": "8-9",
-    "loan_count": 78374,
+    "loan_count": 78614,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168412637",
@@ -29,11 +29,11 @@
       "science"
     ],
     "age_band": "10-11",
-    "loan_count": 67495,
+    "loan_count": 67428,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791164135790",
@@ -47,11 +47,11 @@
       "science"
     ],
     "age_band": "10-11",
-    "loan_count": 50423,
+    "loan_count": 51197,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791169236973",
@@ -65,11 +65,11 @@
       "animal"
     ],
     "age_band": "8-9",
-    "loan_count": 20777,
+    "loan_count": 20764,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788950998363",
@@ -83,14 +83,14 @@
       "science"
     ],
     "age_band": "8-9",
-    "loan_count": 17249,
+    "loan_count": 16786,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
-    "isbn": "9791130698441",
+    "isbn": "9791130696614",
     "title": "만화 한국 신화 :어린이를 위한 우리 인문학",
     "author": "글: 박정효 ;김기수",
     "publisher": "다산북스",
@@ -100,11 +100,11 @@
       "art"
     ],
     "age_band": "8-9",
-    "loan_count": 16127,
+    "loan_count": 16105,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168440258",
@@ -120,11 +120,11 @@
       "insect"
     ],
     "age_band": "8-9",
-    "loan_count": 11520,
+    "loan_count": 11512,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791164137800",
@@ -137,11 +137,11 @@
       "art"
     ],
     "age_band": "8-9",
-    "loan_count": 10994,
+    "loan_count": 10969,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791194616016",
@@ -154,14 +154,14 @@
       "history"
     ],
     "age_band": "10-11",
-    "loan_count": 138192,
+    "loan_count": 138113,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
-    "isbn": "9791193031902",
+    "isbn": "9791193031919",
     "title": "설민석의 세계사 대모험",
     "author": "글: 설민석,그림: 박성일",
     "publisher": "단꿈아이",
@@ -171,11 +171,11 @@
       "history"
     ],
     "age_band": "10-11",
-    "loan_count": 76712,
+    "loan_count": 75733,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788934941330",
@@ -188,11 +188,11 @@
       "history"
     ],
     "age_band": "8-9",
-    "loan_count": 21186,
+    "loan_count": 21166,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791190630016",
@@ -206,11 +206,11 @@
       "cooking"
     ],
     "age_band": "10-11",
-    "loan_count": 17606,
+    "loan_count": 17593,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791173571442",
@@ -223,11 +223,11 @@
       "history"
     ],
     "age_band": "10-11",
-    "loan_count": 17563,
+    "loan_count": 17565,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791130651446",
@@ -240,11 +240,11 @@
       "history"
     ],
     "age_band": "10-11",
-    "loan_count": 8286,
+    "loan_count": 8283,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788950900830",
@@ -257,11 +257,11 @@
       "history"
     ],
     "age_band": "12-13",
-    "loan_count": 7046,
+    "loan_count": 7385,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168415409",
@@ -274,11 +274,11 @@
       "science"
     ],
     "age_band": "8-9",
-    "loan_count": 100094,
+    "loan_count": 99989,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791173321610",
@@ -291,11 +291,11 @@
       "science"
     ],
     "age_band": "8-9",
-    "loan_count": 80177,
+    "loan_count": 80089,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168415188",
@@ -308,11 +308,11 @@
       "science"
     ],
     "age_band": "8-9",
-    "loan_count": 39164,
+    "loan_count": 39161,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791171713417",
@@ -325,14 +325,14 @@
       "science"
     ],
     "age_band": "8-9",
-    "loan_count": 19577,
+    "loan_count": 20022,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
-    "isbn": "9791171171026",
+    "isbn": "9791171171019",
     "title": "물리박사 김상욱의 수상한 연구실 :어린이를 위한 세상의 모든 과학",
     "author": "글: 김하연 ;그림: 정순규",
     "publisher": "아울북(북이십일 아울북)",
@@ -342,11 +342,11 @@
       "science"
     ],
     "age_band": "10-11",
-    "loan_count": 19570,
+    "loan_count": 19566,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788936447694",
@@ -359,11 +359,11 @@
       "animal"
     ],
     "age_band": "8-9",
-    "loan_count": 50098,
+    "loan_count": 50023,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791130679990",
@@ -376,11 +376,11 @@
       "animal"
     ],
     "age_band": "8-9",
-    "loan_count": 34398,
+    "loan_count": 34367,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791199398122",
@@ -393,11 +393,11 @@
       "animal"
     ],
     "age_band": "10-11",
-    "loan_count": 13338,
+    "loan_count": 13325,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168412705",
@@ -411,11 +411,11 @@
       "sealife"
     ],
     "age_band": "6-7",
-    "loan_count": 4061,
+    "loan_count": 4058,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788934991991",
@@ -428,11 +428,11 @@
       "animal"
     ],
     "age_band": "8-9",
-    "loan_count": 3012,
+    "loan_count": 3013,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168343146",
@@ -446,11 +446,11 @@
       "sealife"
     ],
     "age_band": "10-11",
-    "loan_count": 2537,
+    "loan_count": 2529,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168091535",
@@ -463,11 +463,11 @@
       "body"
     ],
     "age_band": "10-11",
-    "loan_count": 79552,
+    "loan_count": 80312,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788950983499",
@@ -480,11 +480,11 @@
       "body"
     ],
     "age_band": "10-11",
-    "loan_count": 50205,
+    "loan_count": 50204,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791171712465",
@@ -497,11 +497,11 @@
       "body"
     ],
     "age_band": "8-9",
-    "loan_count": 14984,
+    "loan_count": 14978,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791162337301",
@@ -514,11 +514,11 @@
       "body"
     ],
     "age_band": "6-7",
-    "loan_count": 5618,
+    "loan_count": 5600,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791130677712",
@@ -532,11 +532,11 @@
       "cooking"
     ],
     "age_band": "10-11",
-    "loan_count": 1183,
+    "loan_count": 1182,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791192697369",
@@ -553,7 +553,7 @@
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791193506332",
@@ -566,11 +566,11 @@
       "body"
     ],
     "age_band": "6-7",
-    "loan_count": 470,
+    "loan_count": 468,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791192655383",
@@ -583,11 +583,11 @@
       "body"
     ],
     "age_band": "12-13",
-    "loan_count": 392,
+    "loan_count": 391,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791165883607",
@@ -600,28 +600,11 @@
       "space"
     ],
     "age_band": "6-7",
-    "loan_count": 453,
+    "loan_count": 455,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
-  },
-  {
-    "isbn": "9791160944518",
-    "title": "우주로 간 김땅콩 :윤지회 그림책",
-    "author": "글·그림: 윤지회",
-    "publisher": "사계절",
-    "pub_year": "2019",
-    "kdc": "813.7",
-    "topic_tags": [
-      "space"
-    ],
-    "age_band": "6-7",
-    "loan_count": 452,
-    "availability": "대출가능여부 조회 필요",
-    "source": "data4library:인기대출(실데이터)",
-    "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788931341430",
@@ -634,11 +617,28 @@
       "space"
     ],
     "age_band": "6-7",
-    "loan_count": 450,
+    "loan_count": 452,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
+  },
+  {
+    "isbn": "9791160944518",
+    "title": "우주로 간 김땅콩 :윤지회 그림책",
+    "author": "글·그림: 윤지회",
+    "publisher": "사계절",
+    "pub_year": "2019",
+    "kdc": "813.7",
+    "topic_tags": [
+      "space"
+    ],
+    "age_band": "6-7",
+    "loan_count": 449,
+    "availability": "대출가능여부 조회 필요",
+    "source": "data4library:인기대출(실데이터)",
+    "is_seed": 0,
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791130640280",
@@ -651,11 +651,11 @@
       "plant"
     ],
     "age_band": "8-9",
-    "loan_count": 13006,
+    "loan_count": 12987,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168342491",
@@ -669,11 +669,11 @@
       "sports"
     ],
     "age_band": "8-9",
-    "loan_count": 4041,
+    "loan_count": 4042,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168341753",
@@ -687,11 +687,11 @@
       "sports"
     ],
     "age_band": "8-9",
-    "loan_count": 3995,
+    "loan_count": 3993,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791167552006",
@@ -704,11 +704,11 @@
       "plant"
     ],
     "age_band": "10-11",
-    "loan_count": 1856,
+    "loan_count": 1855,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791190337427",
@@ -721,11 +721,11 @@
       "plant"
     ],
     "age_band": "10-11",
-    "loan_count": 1796,
+    "loan_count": 1792,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788966351411",
@@ -738,11 +738,11 @@
       "plant"
     ],
     "age_band": "6-7",
-    "loan_count": 1074,
+    "loan_count": 1071,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791158360337",
@@ -755,11 +755,11 @@
       "plant"
     ],
     "age_band": "6-7",
-    "loan_count": 691,
+    "loan_count": 689,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791165703639",
@@ -772,11 +772,11 @@
       "plant"
     ],
     "age_band": "6-7",
-    "loan_count": 658,
+    "loan_count": 659,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791169231503",
@@ -789,11 +789,11 @@
       "sealife"
     ],
     "age_band": "8-9",
-    "loan_count": 2470,
+    "loan_count": 2466,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791171715350",
@@ -810,7 +810,7 @@
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788927748212",
@@ -823,11 +823,11 @@
       "sealife"
     ],
     "age_band": "8-9",
-    "loan_count": 1764,
+    "loan_count": 1755,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791162331088",
@@ -840,11 +840,11 @@
       "sealife"
     ],
     "age_band": "10-11",
-    "loan_count": 1417,
+    "loan_count": 1415,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791173714146",
@@ -857,11 +857,11 @@
       "sealife"
     ],
     "age_band": "8-9",
-    "loan_count": 1321,
+    "loan_count": 1314,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168411692",
@@ -874,11 +874,11 @@
       "sports"
     ],
     "age_band": "8-9",
-    "loan_count": 27438,
+    "loan_count": 27411,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168343252",
@@ -891,11 +891,11 @@
       "sports"
     ],
     "age_band": "8-9",
-    "loan_count": 5254,
+    "loan_count": 5262,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791168341180",
@@ -908,11 +908,11 @@
       "sports"
     ],
     "age_band": "8-9",
-    "loan_count": 4776,
+    "loan_count": 4770,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788936446819",
@@ -925,11 +925,11 @@
       "sports"
     ],
     "age_band": "6-7",
-    "loan_count": 2622,
+    "loan_count": 2620,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791158364595",
@@ -942,11 +942,11 @@
       "sports"
     ],
     "age_band": "6-7",
-    "loan_count": 1445,
+    "loan_count": 1438,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791198381811",
@@ -959,11 +959,11 @@
       "sports"
     ],
     "age_band": "10-11",
-    "loan_count": 1289,
+    "loan_count": 1290,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791162041376",
@@ -976,11 +976,11 @@
       "cooking"
     ],
     "age_band": "8-9",
-    "loan_count": 22701,
+    "loan_count": 22679,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788936429515",
@@ -993,11 +993,11 @@
       "cooking"
     ],
     "age_band": "6-7",
-    "loan_count": 2117,
+    "loan_count": 2119,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791192686103",
@@ -1010,11 +1010,11 @@
       "cooking"
     ],
     "age_band": "6-7",
-    "loan_count": 1074,
+    "loan_count": 1076,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791198833228",
@@ -1027,11 +1027,11 @@
       "cooking"
     ],
     "age_band": "6-7",
-    "loan_count": 928,
+    "loan_count": 926,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791165810184",
@@ -1044,11 +1044,11 @@
       "cooking"
     ],
     "age_band": "6-7",
-    "loan_count": 817,
+    "loan_count": 815,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788901290706",
@@ -1061,11 +1061,11 @@
       "cooking"
     ],
     "age_band": "6-7",
-    "loan_count": 737,
+    "loan_count": 736,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788936414085",
@@ -1078,11 +1078,11 @@
       "insect"
     ],
     "age_band": "8-9",
-    "loan_count": 1278,
+    "loan_count": 1276,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788936414191",
@@ -1095,11 +1095,11 @@
       "insect"
     ],
     "age_band": "8-9",
-    "loan_count": 1115,
+    "loan_count": 1117,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791159955624",
@@ -1112,11 +1112,11 @@
       "insect"
     ],
     "age_band": "6-7",
-    "loan_count": 1005,
+    "loan_count": 1009,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791169235204",
@@ -1129,11 +1129,11 @@
       "insect"
     ],
     "age_band": "6-7",
-    "loan_count": 981,
+    "loan_count": 982,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788964963371",
@@ -1150,7 +1150,7 @@
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791193207406",
@@ -1167,7 +1167,7 @@
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791141610623",
@@ -1184,7 +1184,7 @@
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9788949136028",
@@ -1201,7 +1201,7 @@
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   },
   {
     "isbn": "9791159955266",
@@ -1214,10 +1214,10 @@
       "music"
     ],
     "age_band": "10-11",
-    "loan_count": 1100,
+    "loan_count": 1098,
     "availability": "대출가능여부 조회 필요",
     "source": "data4library:인기대출(실데이터)",
     "is_seed": 0,
-    "last_verified": "2026-12-10"
+    "last_verified": "2026-12-11"
   }
 ]

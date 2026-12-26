@@ -25,6 +25,10 @@ STEPS = [
 ]
 
 
+DIAGNOSTICS = ("[data4library] ", "[tourapi] ")
+TOUR_PROCESS_TIMEOUT = 630  # Wall-clock cap, including socket reads and cleanup.
+
+
 def main():
     # 이전 실행의 게이트 결과가 남아 가드를 잘못 통과시키지 않도록 먼저 지운다
     for g in ("g2", "g3", "g4"):
@@ -35,9 +39,20 @@ def main():
     log = [f"# 데이터 자동 갱신 {TODAY.isoformat()}"]
     code = 0
     for name, script in STEPS:
-        r = subprocess.run([py, script], cwd=rp(), capture_output=True, text=True,
-                           encoding="utf-8", errors="replace",
-                           env=dict(os.environ, PYTHONIOENCODING="utf-8"))
+        try:
+            r = subprocess.run([py, script], cwd=rp(), capture_output=True, text=True,
+                               encoding="utf-8", errors="replace",
+                               env=dict(os.environ, PYTHONIOENCODING="utf-8"),
+                               timeout=TOUR_PROCESS_TIMEOUT if script == "scripts/collect_tourapi.py" else None)
+        except subprocess.TimeoutExpired as ex:
+            # The child is terminated by subprocess.run. Do not archive arbitrary
+            # partial stdout or exception text (it may contain credentials).
+            stderr = ex.stderr or ""
+            if isinstance(stderr, bytes):
+                stderr = stderr.decode("utf-8", errors="replace")
+            safe = "\n".join(line for line in stderr.splitlines()
+                              if line.startswith("[tourapi] "))
+            r = subprocess.CompletedProcess([], 124, "TourAPI TIME_BUDGET", safe)
         ok = r.returncode == 0
         tail = (r.stdout.strip().splitlines() or [""])[-1]
         status = "OK" if ok else f"FAIL({r.returncode})"
@@ -46,12 +61,15 @@ def main():
         # 수집기의 안전한 진단은 재시도 후 성공한 경우에도 Actions와 아티팩트에 보관.
         stderr_lines = r.stderr.strip().splitlines()
         for line in stderr_lines:
-            if line.startswith("[data4library] "):
+            if line.startswith(DIAGNOSTICS):
                 log.append("    " + line)
                 print(log[-1], flush=True)
         if not ok:
             other_stderr = "\n".join(line for line in stderr_lines
-                                     if not line.startswith("[data4library] "))
+                                     if not line.startswith(DIAGNOSTICS))
+            # TourAPI의 예외 원문에는 서비스 키가 포함된 요청 주소가 있을 수 있다.
+            if other_stderr and script == "scripts/collect_tourapi.py":
+                other_stderr = "TourAPI 추가 오류 원문 생략"
             if other_stderr:
                 log.append("    stderr: " + other_stderr[-400:])
                 print(log[-1])

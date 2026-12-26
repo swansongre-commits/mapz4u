@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "embed": "tfidf-char24",
   "topics": {
     "art": {
@@ -9,13 +9,13 @@
           "id": "tour-3085026",
           "name": "김현관 북촌펜드로잉",
           "type": "상설시설",
-          "score": 0.2172
+          "score": 0.2171
         },
         {
           "id": "tour-2713397",
           "name": "갤러리 더 화",
           "type": "상설시설",
-          "score": 0.1397
+          "score": 0.1396
         },
         {
           "id": "tour-2798046",
@@ -78,7 +78,7 @@
         {
           "isbn": "9791164137800",
           "title": "에그박사의 채집 일기 :스티커로 채집하는 자연 생물 관찰 만화",
-          "score": 0.0836
+          "score": 0.0835
         }
       ],
       "person": {
@@ -128,7 +128,7 @@
           "id": "tour-2778041",
           "name": "이순신대교홍보관",
           "type": "상설시설",
-          "score": 0.158
+          "score": 0.1579
         },
         {
           "id": "tour-129968",
@@ -140,7 +140,7 @@
           "id": "tour-129912",
           "name": "세종호텔 세종갤러리",
           "type": "상설시설",
-          "score": 0.1344
+          "score": 0.1343
         },
         {
           "id": "tour-1755029",
@@ -152,19 +152,19 @@
           "id": "tour-1951646",
           "name": "세종시립민속박물관",
           "type": "상설시설",
-          "score": 0.1292
+          "score": 0.1291
         },
         {
           "id": "tour-4061726",
           "name": "이순신관광체험센터 여해나루",
           "type": "상설시설",
-          "score": 0.1277
+          "score": 0.1276
         },
         {
           "id": "tour-3028068",
           "name": "세종예술의전당",
           "type": "상설시설",
-          "score": 0.1269
+          "score": 0.1268
         }
       ],
       "books": [
@@ -176,7 +176,7 @@
         {
           "isbn": "9788950900830",
           "title": "벌거벗은 세계사",
-          "score": 0.1976
+          "score": 0.1975
         },
         {
           "isbn": "9791130651446",
@@ -191,7 +191,7 @@
         {
           "isbn": "9788934941330",
           "title": "(흔한 남매) 세계사 탐험대",
-          "score": 0.1511
+          "score": 0.151
         }
       ],
       "person": {
@@ -230,13 +230,13 @@
           "id": "tour-4114555",
           "name": "과학책방 갈다",
           "type": "상설시설",
-          "score": 0.2554
+          "score": 0.2553
         },
         {
           "id": "tour-3080852",
           "name": "한생연 실험누리과학관",
           "type": "상설시설",
-          "score": 0.2515
+          "score": 0.2514
         },
         {
           "id": "tour-3369859",
@@ -266,7 +266,7 @@
           "id": "tour-2778182",
           "name": "울산과학관",
           "type": "상설시설",
-          "score": 0.2196
+          "score": 0.2195
         },
         {
           "id": "tour-2545920",
@@ -299,7 +299,7 @@
         {
           "isbn": "9791173321610",
           "title": "흔한남매 과학 탐험대",
-          "score": 0.1988
+          "score": 0.1987
         }
       ],
       "person": {
@@ -349,7 +349,7 @@
           "id": "tour-4098351",
           "name": "글로우사파리 판다100",
           "type": "상설시설",
-          "score": 0.1999
+          "score": 0.1998
         },
         {
           "id": "tour-130256",
@@ -379,7 +379,7 @@
           "id": "tour-130743",
           "name": "창조자연사박물관",
           "type": "상설시설",
-          "score": 0.1513
+          "score": 0.1512
         },
         {
           "id": "tour-130560",
@@ -407,7 +407,7 @@
         {
           "isbn": "9788936447694",
           "title": "고양이 해결사 깜냥",
-          "score": 0.2278
+          "score": 0.2277
         },
         {
           "isbn": "9791164389889",
@@ -486,7 +486,7 @@
           "id": "tour-1279232",
           "name": "축제극장몸짓",
           "type": "상설시설",
-          "score": 0.2182
+          "score": 0.2181
         },
         {
           "id": "tour-774640",
@@ -505,12 +505,12 @@
         {
           "isbn": "9791192655383",
           "title": "감염 동물",
-          "score": 0.3287
+          "score": 0.3286
         },
         {
           "isbn": "9791171712465",
           "title": "소맥거핀의 인체 친구들",
-          "score": 0.2117
+          "score": 0.2116
         },
         {
           "isbn": "9791162337301",
@@ -587,7 +587,7 @@
           "id": "tour-129857",
           "name": "부천문화원",
           "type": "상설시설",
-          "score": 0.1754
+          "score": 0.1753
         },
         {
           "id": "tour-129866",
@@ -605,7 +605,7 @@
           "id": "tour-129879",
           "name": "연천문화원",
           "type": "상설시설",
-          "score": 0.1703
+          "score": 0.1702
         },
         {
           "id": "tour-130377",
@@ -662,13 +662,13 @@
           "id": "tour-2609320",
           "name": "지혜의 숲",
           "type": "상설시설",
-          "score": 0.3017
+          "score": 0.3016
         },
         {
           "id": "tour-3056730",
           "name": "민병갈 식물도서관",
           "type": "상설시설",
-          "score": 0.1958
+          "score": 0.1957
         },
         {
           "id": "tour-2613675",
@@ -698,7 +698,7 @@
           "id": "tour-2953078",
           "name": "호랑가시나무 아트폴리곤",
           "type": "상설시설",
-          "score": 0.1669
+          "score": 0.1668
         },
         {
           "id": "tour-2362581",
@@ -711,7 +711,7 @@
         {
           "isbn": "9791158360337",
           "title": "꽃에서 나온 코끼리",
-          "score": 0.1611
+          "score": 0.161
         },
         {
           "isbn": "9791190337427",
@@ -726,7 +726,7 @@
         {
           "isbn": "9791168341753",
           "title": "벚꽃 수영장",
-          "score": 0.1333
+          "score": 0.1332
         },
         {
           "isbn": "9791168342491",
@@ -805,7 +805,7 @@
           "id": "tour-2784201",
           "name": "해양생물테마파크",
           "type": "상설시설",
-          "score": 0.1804
+          "score": 0.1803
         },
         {
           "id": "tour-3569581",
@@ -817,7 +817,7 @@
           "id": "tour-2754480",
           "name": "장생포 고래생태체험관",
           "type": "상설시설",
-          "score": 0.1729
+          "score": 0.1728
         }
       ],
       "books": [
@@ -834,7 +834,7 @@
         {
           "isbn": "9791168440326",
           "title": "곤충보다 작아진 정브르 :생물 학습 만화",
-          "score": 0.0912
+          "score": 0.0911
         },
         {
           "isbn": "9791162331088",
@@ -888,76 +888,76 @@
           "id": "tour-1904335",
           "name": "태권도원",
           "type": "상설시설",
-          "score": 0.3627
+          "score": 0.3634
         },
         {
           "id": "tour-2825248",
           "name": "이스포츠 명예의 전당",
           "type": "상설시설",
-          "score": 0.2744
+          "score": 0.275
         },
         {
           "id": "tour-3351028",
           "name": "수원 월드컵경기장 축구박물관",
           "type": "상설시설",
-          "score": 0.1978
+          "score": 0.1983
         },
         {
           "id": "tour-130203",
           "name": "수영민속예술관",
           "type": "상설시설",
-          "score": 0.1973
+          "score": 0.1979
         },
         {
           "id": "tour-4152109",
           "name": "대구스포츠기념관",
           "type": "상설시설",
-          "score": 0.1922
+          "score": 0.1929
         },
         {
           "id": "tour-130568",
           "name": "갤러리 미즈",
           "type": "상설시설",
-          "score": 0.1796
+          "score": 0.1807
         },
         {
           "id": "tour-3057862",
           "name": "김수영문학관",
           "type": "상설시설",
-          "score": 0.1759
+          "score": 0.1767
         },
         {
           "id": "tour-596511",
           "name": "국기원(세계태권도본부)",
           "type": "상설시설",
-          "score": 0.1712
+          "score": 0.1718
         }
       ],
       "books": [
         {
           "isbn": "9791168341180",
           "title": "야옹이 수영 교실",
-          "score": 0.2314
+          "score": 0.2319
         },
         {
           "isbn": "9791168342491",
           "title": "불꽃 수영 대회",
-          "score": 0.2196
+          "score": 0.2202
         },
         {
           "isbn": "9791158364595",
           "title": "질투는 아웃, 야구 장갑! :유설화 그림책",
-          "score": 0.1799
+          "score": 0.1803
         },
         {
           "isbn": "9791198381811",
           "title": "대충 봐도 머리에 남는 어린이 야구 상식 :야구의 재미를 제대로 알게 하는 알쏭달쏭 야구의 모든 것",
-          "score": 0.1634
+          "score": 0.1636
         },
         {
           "isbn": "9791168341753",
           "title": "벚꽃 수영장",
-          "score": 0.158
+          "score": 0.1586
         }
       ],
       "person": {
@@ -1001,7 +1001,7 @@
           "id": "tour-3002799",
           "name": "한국전통음식박물관",
           "type": "상설시설",
-          "score": 0.2006
+          "score": 0.2005
         },
         {
           "id": "tour-231964",
@@ -1096,76 +1096,76 @@
           "id": "tour-3011031",
           "name": "곤충테마여행",
           "type": "상설시설",
-          "score": 0.1759
+          "score": 0.1784
         },
         {
           "id": "tour-2513112",
           "name": "와동 생태곤충 체험관",
           "type": "상설시설",
-          "score": 0.1589
+          "score": 0.1612
         },
         {
           "id": "tour-2550788",
           "name": "여주곤충박물관",
           "type": "상설시설",
-          "score": 0.1541
+          "score": 0.1564
         },
         {
           "id": "tour-1181485",
           "name": "상주박물관",
           "type": "상설시설",
-          "score": 0.1532
+          "score": 0.1555
         },
         {
           "id": "tour-2605321",
           "name": "양평곤충박물관",
           "type": "상설시설",
-          "score": 0.1531
+          "score": 0.1554
         },
         {
           "id": "tour-130467",
           "name": "영월곤충박물관",
           "type": "상설시설",
-          "score": 0.1444
+          "score": 0.1466
         },
         {
           "id": "tour-3056827",
           "name": "순천곤충박물관",
           "type": "상설시설",
-          "score": 0.1399
+          "score": 0.1421
         },
         {
           "id": "tour-2779301",
           "name": "영암곤충박물관",
           "type": "상설시설",
-          "score": 0.1397
+          "score": 0.1419
         }
       ],
       "books": [
         {
           "isbn": "9791159955624",
           "title": "곤충 찜질방",
-          "score": 0.2423
+          "score": 0.2449
         },
         {
           "isbn": "9791193207406",
           "title": "곤충 호텔",
-          "score": 0.1925
+          "score": 0.1952
         },
         {
           "isbn": "9788936429690",
           "title": "복숭아와 애벌레 :안녕달 그림책",
-          "score": 0.1778
+          "score": 0.1788
         },
         {
           "isbn": "9788936414085",
           "title": "나는 3학년 2반 7번 애벌레 :김원아 동화",
-          "score": 0.1521
+          "score": 0.1528
         },
         {
           "isbn": "9788936414191",
           "title": "나는 3학년 2반 전설의 애벌레 :김원아 동화",
-          "score": 0.1508
+          "score": 0.1516
         }
       ],
       "person": {
@@ -1216,7 +1216,7 @@
           "id": "tour-2772315",
           "name": "음악역 1939",
           "type": "상설시설",
-          "score": 0.2001
+          "score": 0.2
         },
         {
           "id": "tour-130124",
@@ -1301,7 +1301,7 @@
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.309
+        "score": 0.3091
       },
       {
         "topic": "plant",
@@ -1318,7 +1318,7 @@
       {
         "topic": "insect",
         "name": "곤충",
-        "score": 0.3721
+        "score": 0.3703
       }
     ],
     "science": [
@@ -1349,7 +1349,7 @@
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.3122
+        "score": 0.3121
       },
       {
         "topic": "plant",
@@ -1366,7 +1366,7 @@
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.1668
+        "score": 0.1669
       }
     ],
     "plant": [
@@ -1390,26 +1390,26 @@
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.2843
+        "score": 0.2844
       }
     ],
     "sports": [
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.3286
+        "score": 0.328
       },
       {
         "topic": "art",
         "name": "그림",
-        "score": 0.2564
+        "score": 0.2559
       }
     ],
     "cooking": [
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.3066
+        "score": 0.3065
       },
       {
         "topic": "art",
@@ -1421,19 +1421,19 @@
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.3721
+        "score": 0.3703
       },
       {
         "topic": "animal",
         "name": "동물",
-        "score": 0.2862
+        "score": 0.2854
       }
     ],
     "music": [
       {
         "topic": "history",
         "name": "역사와위인",
-        "score": 0.3201
+        "score": 0.3202
       },
       {
         "topic": "art",
@@ -1444,42 +1444,42 @@
   },
   "adjacency_matrix": {
     "art": {
-      "history": 0.309,
-      "science": 0.157,
+      "history": 0.3091,
+      "science": 0.1571,
       "animal": 0.1671,
       "body": 0.168,
-      "space": 0.1581,
+      "space": 0.1582,
       "plant": 0.2933,
-      "sealife": 0.1325,
-      "sports": 0.2564,
+      "sealife": 0.1326,
+      "sports": 0.2559,
       "cooking": 0.1341,
-      "insect": 0.1748,
+      "insect": 0.174,
       "music": 0.2566
     },
     "history": {
-      "art": 0.309,
-      "science": 0.1967,
+      "art": 0.3091,
+      "science": 0.1968,
       "animal": 0.408,
-      "body": 0.3122,
-      "space": 0.1668,
+      "body": 0.3121,
+      "space": 0.1669,
       "plant": 0.3223,
-      "sealife": 0.2843,
-      "sports": 0.3286,
-      "cooking": 0.3066,
-      "insect": 0.3721,
-      "music": 0.3201
+      "sealife": 0.2844,
+      "sports": 0.328,
+      "cooking": 0.3065,
+      "insect": 0.3703,
+      "music": 0.3202
     },
     "science": {
-      "art": 0.157,
-      "history": 0.1967,
+      "art": 0.1571,
+      "history": 0.1968,
       "animal": 0.2397,
       "body": 0.14,
       "space": 0.3904,
       "plant": 0.1432,
       "sealife": 0.2118,
-      "sports": 0.1073,
+      "sports": 0.1071,
       "cooking": 0.0761,
-      "insect": 0.1383,
+      "insect": 0.1377,
       "music": 0.1215
     },
     "animal": {
@@ -1487,117 +1487,117 @@
       "history": 0.408,
       "science": 0.2397,
       "body": 0.1234,
-      "space": 0.1243,
-      "plant": 0.2079,
+      "space": 0.1244,
+      "plant": 0.2078,
       "sealife": 0.4139,
-      "sports": 0.1331,
+      "sports": 0.1329,
       "cooking": 0.1174,
-      "insect": 0.2862,
+      "insect": 0.2854,
       "music": 0.1284
     },
     "body": {
       "art": 0.168,
-      "history": 0.3122,
+      "history": 0.3121,
       "science": 0.14,
       "animal": 0.1234,
       "space": 0.0688,
       "plant": 0.1722,
-      "sealife": 0.0881,
-      "sports": 0.1128,
+      "sealife": 0.088,
+      "sports": 0.1125,
       "cooking": 0.0991,
-      "insect": 0.1104,
+      "insect": 0.1097,
       "music": 0.1379
     },
     "space": {
-      "art": 0.1581,
-      "history": 0.1668,
+      "art": 0.1582,
+      "history": 0.1669,
       "science": 0.3904,
-      "animal": 0.1243,
+      "animal": 0.1244,
       "body": 0.0688,
-      "plant": 0.1197,
+      "plant": 0.1198,
       "sealife": 0.0972,
-      "sports": 0.1031,
+      "sports": 0.1029,
       "cooking": 0.0607,
-      "insect": 0.0933,
-      "music": 0.0994
+      "insect": 0.0928,
+      "music": 0.0995
     },
     "plant": {
       "art": 0.2933,
       "history": 0.3223,
       "science": 0.1432,
-      "animal": 0.2079,
+      "animal": 0.2078,
       "body": 0.1722,
-      "space": 0.1197,
+      "space": 0.1198,
       "sealife": 0.1669,
-      "sports": 0.1792,
-      "cooking": 0.0873,
-      "insect": 0.145,
+      "sports": 0.1789,
+      "cooking": 0.0872,
+      "insect": 0.1441,
       "music": 0.1599
     },
     "sealife": {
-      "art": 0.1325,
-      "history": 0.2843,
+      "art": 0.1326,
+      "history": 0.2844,
       "science": 0.2118,
       "animal": 0.4139,
-      "body": 0.0881,
+      "body": 0.088,
       "space": 0.0972,
       "plant": 0.1669,
-      "sports": 0.1391,
-      "cooking": 0.0901,
-      "insect": 0.1335,
+      "sports": 0.1389,
+      "cooking": 0.09,
+      "insect": 0.1327,
       "music": 0.0957
     },
     "sports": {
-      "art": 0.2564,
-      "history": 0.3286,
-      "science": 0.1073,
-      "animal": 0.1331,
-      "body": 0.1128,
-      "space": 0.1031,
-      "plant": 0.1792,
-      "sealife": 0.1391,
-      "cooking": 0.1286,
-      "insect": 0.1452,
-      "music": 0.1444
+      "art": 0.2559,
+      "history": 0.328,
+      "science": 0.1071,
+      "animal": 0.1329,
+      "body": 0.1125,
+      "space": 0.1029,
+      "plant": 0.1789,
+      "sealife": 0.1389,
+      "cooking": 0.1283,
+      "insect": 0.1441,
+      "music": 0.144
     },
     "cooking": {
       "art": 0.1341,
-      "history": 0.3066,
+      "history": 0.3065,
       "science": 0.0761,
       "animal": 0.1174,
       "body": 0.0991,
       "space": 0.0607,
-      "plant": 0.0873,
-      "sealife": 0.0901,
-      "sports": 0.1286,
-      "insect": 0.1223,
+      "plant": 0.0872,
+      "sealife": 0.09,
+      "sports": 0.1283,
+      "insect": 0.1215,
       "music": 0.1073
     },
     "insect": {
-      "art": 0.1748,
-      "history": 0.3721,
-      "science": 0.1383,
-      "animal": 0.2862,
-      "body": 0.1104,
-      "space": 0.0933,
-      "plant": 0.145,
-      "sealife": 0.1335,
-      "sports": 0.1452,
-      "cooking": 0.1223,
-      "music": 0.1276
+      "art": 0.174,
+      "history": 0.3703,
+      "science": 0.1377,
+      "animal": 0.2854,
+      "body": 0.1097,
+      "space": 0.0928,
+      "plant": 0.1441,
+      "sealife": 0.1327,
+      "sports": 0.1441,
+      "cooking": 0.1215,
+      "music": 0.1269
     },
     "music": {
       "art": 0.2566,
-      "history": 0.3201,
+      "history": 0.3202,
       "science": 0.1215,
       "animal": 0.1284,
       "body": 0.1379,
-      "space": 0.0994,
+      "space": 0.0995,
       "plant": 0.1599,
       "sealife": 0.0957,
-      "sports": 0.1444,
+      "sports": 0.144,
       "cooking": 0.1073,
-      "insect": 0.1276
+      "insect": 0.1269
     }
   },
   "discover_quota": {
